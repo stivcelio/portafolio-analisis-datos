@@ -15,8 +15,8 @@
 -- estandar en analisis de cosechas de credito.
 --
 -- Esto importa: con los 39.717 prestamos la morosidad "aparente" seria
--- 14,2%; sobre los 38.577 cerrados es 14,6%. La diferencia es pequena
--- aqui, pero el criterio es el que se defiende en una entrevista.
+-- 14,2%; sobre los 38.577 cerrados es 14,6%. La diferencia es pequena,
+-- pero prefiero un criterio que se sostenga a un numero mas redondo.
 -- =====================================================================
 
 DROP VIEW IF EXISTS prestamos_cerrados;
