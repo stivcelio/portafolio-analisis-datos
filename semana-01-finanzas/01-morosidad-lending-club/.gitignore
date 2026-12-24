@@ -1,0 +1,10 @@
+# Datos: se descargan con datos/descargar_datos.py, no se versionan
+datos/loan.csv
+datos/*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
